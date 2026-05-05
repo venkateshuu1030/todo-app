@@ -9,3 +9,4 @@ Simple command-line To-Do app using Python.
 
 ## Run
 python main.py
+## check the output
